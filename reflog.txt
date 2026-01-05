@@ -1,0 +1,11 @@
+fcdc90b HEAD@{0}: merge feature-welcome-message: Fast-forward
+2bf1d7d HEAD@{1}: checkout: moving from feature-welcome-message to main
+fcdc90b HEAD@{2}: commit: Added welcome message to hello.txt
+2bf1d7d HEAD@{3}: checkout: moving from main to feature-welcome-message
+2bf1d7d HEAD@{4}: reset: moving to origin/main
+5d2b120 HEAD@{5}: merge feature-welcome-message: Fast-forward
+2bf1d7d HEAD@{6}: checkout: moving from feature-welcome-message to main
+5d2b120 HEAD@{7}: commit: Added welcome message to hello.txt
+2bf1d7d HEAD@{8}: checkout: moving from main to feature-welcome-message
+2bf1d7d HEAD@{9}: commit: Added hello.txt
+a85f168 HEAD@{10}: commit (initial): Initial commit
